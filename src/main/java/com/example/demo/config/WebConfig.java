@@ -15,7 +15,12 @@ public class WebConfig implements WebMvcConfigurer {
                 .normalize()
                 .toUri()
                 .toString();
+
         registry.addResourceHandler("/images/**")
-                .addResourceLocations(uploadPath);
+                .addResourceLocations(uploadPath.endsWith("/")
+                        ? uploadPath
+                        : uploadPath + "/");
     }
+
+
 }

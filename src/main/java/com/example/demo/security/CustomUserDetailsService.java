@@ -24,4 +24,8 @@ public class CustomUserDetailsService implements UserDetailsService {
                 .authorities("ROLE_" + user.getRole().name())
                 .build();
     }
+
+    
+
+
 }

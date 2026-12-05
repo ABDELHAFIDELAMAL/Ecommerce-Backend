@@ -2,14 +2,17 @@
 package com.example.demo.services;
 
 import com.example.demo.entities.User;
+import com.example.demo.enums.Role;
 import com.example.demo.exceptions.AlReadyExistException;
 import com.example.demo.repositories.UserRepository;
 import jakarta.transaction.Transactional;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.security.oauth2.core.user.OAuth2User;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
+import java.util.UUID;
 
 @Service
 public class UserService implements IUserService {
@@ -87,5 +90,21 @@ public class UserService implements IUserService {
         user.setPassword(passwordEncoder.encode(user.getPassword()));
 
         return userRepository.save(user);
+    }
+
+    @Transactional
+    public User findOrCreateOAuthUser(String email, OAuth2User oauthUser) {
+        return userRepository.findByEmail(email)
+                .orElseGet(() -> {
+                    User user = new User();
+
+                    user.setEmail(email);
+                    user.setFirstName(oauthUser.getAttribute("given_name"));
+                    user.setLastName(oauthUser.getAttribute("family_name"));
+                    user.setPassword(passwordEncoder.encode(UUID.randomUUID().toString()));
+                    user.setRole(Role.USER);
+
+                    return userRepository.save(user);
+                });
     }
 }

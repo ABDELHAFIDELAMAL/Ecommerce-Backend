@@ -3,6 +3,7 @@ package com.example.demo.services;
 import com.example.demo.entities.Cart;
 import com.example.demo.entities.CartItem;
 import com.example.demo.entities.Product;
+import com.example.demo.entities.User;
 import com.example.demo.repositories.CartItemRepository;
 import com.example.demo.repositories.CartRepository;
 import com.example.demo.repositories.ProductRepository;
@@ -24,7 +25,7 @@ public class CartItemService implements ICartItemService {
     @Override
     @Transactional
     public Cart addToCart(Long cartId, Long productId, int quantity) {
-
+        
         if (quantity <= 0) {
             throw new IllegalArgumentException(
                     "Quantity must be greater than zero");
