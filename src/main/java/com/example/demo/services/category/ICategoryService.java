@@ -1,7 +1,6 @@
-package com.example.demo.services;
+package com.example.demo.services.category;
 
 import com.example.demo.entities.Category;
-import com.example.demo.entities.Product;
 import com.example.demo.exceptions.AlReadyExistException;
 import com.example.demo.exceptions.NotFoundException;
 

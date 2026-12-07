@@ -1,4 +1,4 @@
-package com.example.demo.services;
+package com.example.demo.services.cart;
 
 import com.example.demo.entities.Cart;
 import com.example.demo.entities.User;
@@ -6,16 +6,15 @@ import com.example.demo.exceptions.NotFoundException;
 import com.example.demo.repositories.CartItemRepository;
 import com.example.demo.repositories.CartRepository;
 import com.example.demo.repositories.UserRepository;
-import org.aspectj.weaver.ast.Not;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
-import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.List;
 
 @Service
-public class CartService implements ICartService{
+public class CartService implements ICartService {
 
     @Autowired
     private CartRepository cartRepository;
@@ -77,21 +76,26 @@ public class CartService implements ICartService{
         cartRepository.save(cart);
     }
 
+    @Transactional
     @Override
     public Cart getOrCreateCart(Long userId) {
+
         return cartRepository.findByUserId(userId)
-                .orElseGet(()->{
-                    try {
-                        User user = userRepository.findById(userId)
-                                .orElseThrow(()-> new NotFoundException("User not found"));
-                        Cart cart = user.getCart();
-                        cart.setUser(user);
-                        cart.setCreatedAt(LocalDateTime.now());
-                        cart.setTotalPrice(0.0);
-                        return cartRepository.save(cart);
-                    } catch (NotFoundException e) {
-                        throw new RuntimeException(e);
-                    }
+                .orElseGet(() -> {
+
+                    User user = userRepository.findById(userId)
+                            .orElseThrow(() ->
+                                    new RuntimeException("User not found"));
+
+                    Cart cart = new Cart();
+
+                    cart.setUser(user);
+                    cart.setCreatedAt(LocalDateTime.now());
+                    cart.setTotalPrice(0.0);
+
+                    user.setCart(cart);
+
+                    return cartRepository.save(cart);
                 });
     }
 }

@@ -2,7 +2,7 @@ package com.example.demo.controllers;
 
 import com.example.demo.entities.Address;
 import com.example.demo.response.ApiResponse;
-import com.example.demo.services.IAddressService;
+import com.example.demo.services.address.IAddressService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

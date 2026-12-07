@@ -1,7 +1,5 @@
-package com.example.demo.services;
+package com.example.demo.services.product;
 
-import com.example.demo.entities.Category;
-import com.example.demo.entities.Image;
 import com.example.demo.entities.Product;
 import com.example.demo.entities.Review;
 import com.example.demo.exceptions.AlReadyExistException;

@@ -1,4 +1,4 @@
-package com.example.demo.services;
+package com.example.demo.services.product;
 
 
 import com.example.demo.entities.Category;
@@ -20,7 +20,7 @@ import java.util.List;
 
 @Service
 @Transactional
-public class ProductService implements IProductService{
+public class ProductService implements IProductService {
 
     @Autowired
     private ProductRepository productRepository ;

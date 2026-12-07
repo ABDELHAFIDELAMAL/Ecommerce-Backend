@@ -3,7 +3,7 @@ package com.example.demo.controllers;
 import com.example.demo.entities.User;
 import com.example.demo.exceptions.AlReadyExistException;
 import com.example.demo.response.ApiResponse;
-import com.example.demo.services.IUserService;
+import com.example.demo.services.user.IUserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

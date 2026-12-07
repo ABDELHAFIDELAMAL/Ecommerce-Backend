@@ -1,9 +1,8 @@
-package com.example.demo.services;
+package com.example.demo.services.cart;
 
 import com.example.demo.entities.Cart;
 import com.example.demo.entities.CartItem;
 import com.example.demo.entities.Product;
-import com.example.demo.entities.User;
 import com.example.demo.repositories.CartItemRepository;
 import com.example.demo.repositories.CartRepository;
 import com.example.demo.repositories.ProductRepository;

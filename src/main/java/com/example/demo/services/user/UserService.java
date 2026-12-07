@@ -1,5 +1,5 @@
 
-package com.example.demo.services;
+package com.example.demo.services.user;
 
 import com.example.demo.entities.User;
 import com.example.demo.enums.Role;

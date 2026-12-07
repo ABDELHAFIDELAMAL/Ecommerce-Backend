@@ -1,4 +1,4 @@
-package com.example.demo.services;
+package com.example.demo.services.promotion;
 
 import com.example.demo.entities.Promotion;
 import com.example.demo.enums.DiscountType;

@@ -1,4 +1,4 @@
-package com.example.demo.services;
+package com.example.demo.services.review;
 
 import com.example.demo.entities.Review;
 import com.example.demo.exceptions.NotFoundException;

@@ -1,6 +1,6 @@
 package com.example.demo.controllers;
 
-import com.example.demo.services.AuthService;
+import com.example.demo.services.auth.AuthService;
 import com.example.demo.dto.AuthResponse;
 import com.example.demo.dto.LoginRequest;
 import com.example.demo.dto.RegisterRequest;

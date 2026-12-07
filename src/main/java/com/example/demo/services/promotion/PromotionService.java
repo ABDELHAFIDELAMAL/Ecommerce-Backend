@@ -1,4 +1,4 @@
-package com.example.demo.services;
+package com.example.demo.services.promotion;
 
 import com.example.demo.entities.Promotion;
 import com.example.demo.enums.DiscountType;
@@ -8,7 +8,6 @@ import com.example.demo.repositories.PromotionRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;

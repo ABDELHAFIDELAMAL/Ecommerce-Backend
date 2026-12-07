@@ -2,7 +2,7 @@ package com.example.demo.controllers;
 
 import com.example.demo.entities.OrderItem;
 import com.example.demo.response.ApiResponse;
-import com.example.demo.services.IOrderItemService;
+import com.example.demo.services.order.IOrderItemService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

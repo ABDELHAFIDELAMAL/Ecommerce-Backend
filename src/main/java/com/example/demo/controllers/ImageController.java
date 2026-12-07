@@ -1,16 +1,12 @@
 package com.example.demo.controllers;
 
-import com.example.demo.entities.Image;
 import com.example.demo.response.ApiResponse;
-import com.example.demo.services.IImageService;
+import com.example.demo.services.image.IImageService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
-import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
-
-import java.util.List;
 
 @RestController
 @RequestMapping(path = "/api/v1/images")

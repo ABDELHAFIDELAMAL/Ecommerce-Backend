@@ -1,4 +1,4 @@
-package com.example.demo.services;
+package com.example.demo.services.image;
 
 import com.example.demo.entities.Image;
 import com.example.demo.entities.Product;
@@ -16,7 +16,7 @@ import java.util.List;
 import java.util.UUID;
 
 @Service
-public class ImageService implements IImageService{
+public class ImageService implements IImageService {
 
     @Autowired
     private ImageRepository imageRepository ;

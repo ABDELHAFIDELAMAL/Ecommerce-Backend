@@ -3,7 +3,7 @@ package com.example.demo.controllers;
 import com.example.demo.entities.Order;
 import com.example.demo.enums.OrderStatus;
 import com.example.demo.response.ApiResponse;
-import com.example.demo.services.IOrderService;
+import com.example.demo.services.order.IOrderService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

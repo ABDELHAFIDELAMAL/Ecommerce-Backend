@@ -1,4 +1,4 @@
-package com.example.demo.services;
+package com.example.demo.services.category;
 
 import com.example.demo.entities.Category;
 import com.example.demo.exceptions.AlReadyExistException;
@@ -10,7 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 @Service
-public class CategoryService implements ICategoryService{
+public class CategoryService implements ICategoryService {
 
     @Autowired
     private CategoryRepository categoryRepository ;

@@ -1,9 +1,8 @@
-package com.example.demo.services;
+package com.example.demo.services.cart;
 
 import com.example.demo.entities.Cart;
 import com.example.demo.exceptions.NotFoundException;
 
-import java.math.BigDecimal;
 import java.util.List;
 
 public interface ICartService {

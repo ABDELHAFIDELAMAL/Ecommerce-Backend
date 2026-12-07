@@ -3,7 +3,7 @@ package com.example.demo.controllers;
 import com.example.demo.entities.Payment;
 import com.example.demo.enums.PaymentStatus;
 import com.example.demo.response.ApiResponse;
-import com.example.demo.services.IPaymentService;
+import com.example.demo.services.payment.IPaymentService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

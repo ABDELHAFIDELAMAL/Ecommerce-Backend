@@ -1,4 +1,4 @@
-package com.example.demo.services;
+package com.example.demo.services.image;
 
 import com.example.demo.entities.Image;
 import com.example.demo.exceptions.NotFoundException;

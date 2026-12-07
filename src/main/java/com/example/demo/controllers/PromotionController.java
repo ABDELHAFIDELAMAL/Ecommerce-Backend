@@ -4,7 +4,7 @@ package com.example.demo.controllers;
 import com.example.demo.entities.Promotion;
 import com.example.demo.enums.DiscountType;
 import com.example.demo.response.ApiResponse;
-import com.example.demo.services.IPromotionService;
+import com.example.demo.services.promotion.IPromotionService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

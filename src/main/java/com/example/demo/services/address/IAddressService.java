@@ -1,5 +1,5 @@
 
-package com.example.demo.services;
+package com.example.demo.services.address;
 
 import com.example.demo.entities.Address;
 import java.util.List;

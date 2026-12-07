@@ -1,4 +1,4 @@
-package com.example.demo.services;
+package com.example.demo.services.auth;
 
 import com.example.demo.dto.AuthResponse;
 import com.example.demo.dto.LoginRequest;

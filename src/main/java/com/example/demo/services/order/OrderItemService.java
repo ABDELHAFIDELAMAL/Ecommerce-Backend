@@ -1,9 +1,8 @@
-package com.example.demo.services;
+package com.example.demo.services.order;
 
 import com.example.demo.entities.Order;
 import com.example.demo.entities.OrderItem;
 import com.example.demo.entities.Product;
-import com.example.demo.exceptions.NotFoundException;
 import com.example.demo.repositories.OrderItemRepository;
 import com.example.demo.repositories.OrderRepository;
 import com.example.demo.repositories.ProductRepository;

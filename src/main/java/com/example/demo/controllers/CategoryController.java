@@ -4,7 +4,7 @@ import com.example.demo.entities.Category;
 import com.example.demo.exceptions.AlReadyExistException;
 import com.example.demo.exceptions.NotFoundException;
 import com.example.demo.response.ApiResponse;
-import com.example.demo.services.ICategoryService;
+import com.example.demo.services.category.ICategoryService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

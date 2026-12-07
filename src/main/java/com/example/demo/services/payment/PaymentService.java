@@ -1,4 +1,4 @@
-package com.example.demo.services;
+package com.example.demo.services.payment;
 
 import com.example.demo.entities.Order;
 import com.example.demo.entities.Payment;

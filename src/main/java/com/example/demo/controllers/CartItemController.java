@@ -3,7 +3,7 @@ package com.example.demo.controllers;
 import com.example.demo.entities.Cart;
 import com.example.demo.entities.CartItem;
 import com.example.demo.response.ApiResponse;
-import com.example.demo.services.ICartItemService;
+import com.example.demo.services.cart.ICartItemService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
